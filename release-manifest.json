@@ -1,0 +1,25 @@
+{
+  "files": {
+    ".gitattributes": "23302dd90b8bb74b44d365fafef8df20f809b61cb347023951ecf60a88a29651",
+    ".gitignore": "82814d0cfc344511b73796ca6da7f768cb3796f782891c136f6d31e53ae3c12e",
+    "docs/EXPERIMENTS.md": "06d74e1a2468557f5c3af1a17ca4f5f781081edd9a520fef9f606fbdfe137d33",
+    "docs/LOCAL_INPUT.md": "cfd6fe03ce7eb641b79f60a122d87ee51926da47627a7a9ba25bb47ee6d1f704",
+    "docs/PRIVACY.md": "c1655ede5f3638e604a3f295a9aa8f7446cf1489d891f9797b8671bba8a48acc",
+    "docs/VALIDATION.md": "00cc7c4e5b02355693d63ff6becf1b6576a2aea6d87015f72c3afea3bccd821e",
+    "README.md": "f15df5f0e464e4e8ed5a90b393111b307b503722874330f30cf48f485581959b",
+    "requirements-training.txt": "ddb0d630079cafb333c6135a095a5f1d43ca0780f186c7d8a85c95128b8184e3",
+    "requirements.txt": "d85646d44dcfb8dc50ebcc91f0b0d4feee3b7f11322024c3b0f31a2ec8a70483",
+    "results/aggregate_metrics.json": "06b10049adb8a7fe73fed90d11cd3310f2806b108a0bb5077ac0814fe51770e4",
+    "results/figures/confusion_matrices.png": "4af8afb0b15d0f4c877bb522eb555c5eabe18bd32c15dcdbeb6fb0a26bf997cc",
+    "results/figures/metrics.png": "1bea3c3eedc665250a433b1cf1e7bd032ffc8806cd3a7f9580b398010092471b",
+    "results/summary.csv": "2e4b2bd53372a1ec6e43f18f498c924ea6ac2a0388634c641a97e7fee7f534c3",
+    "scripts/audit_release.py": "8ece4f112df173987156122fb2847f4e8a99c8b30ea875ecd73a50c4e2ed67b8",
+    "scripts/plot_results.py": "e09e2668560ab1b41522431c0421a12b400d4466e661af8083958f63da1091c3",
+    "src/balanced_model.py": "11a89abd5ec3b7fe492b01ecb5d373a8e8564e3a42576d42f486b8e894c47f11",
+    "src/baseline_model.py": "3ef7e76aae66a071693e7b0675f931eaa177411d104717421c0cf5f2f4830a8b",
+    "src/data_utils.py": "9bb12575cddffeed266586367f41443b905e9b40ab78f7d430b17280cbf2adc3",
+    "src/features.py": "d681c122a863ffe052a8cbc1ce5cfb136999b250fb98f81b49b5b76281d5a46a",
+    "src/train.py": "f9663712a14adcd8a0672f86665fd5144340739aed36ec89f744f793e3f9e747",
+    "tests/test_release.py": "535fcd8212a256f052f32cca7d5d1a0ede059c28f70ad15e4ed7e4c5890c7d93"
+  }
+}

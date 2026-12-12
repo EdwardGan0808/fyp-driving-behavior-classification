@@ -1,0 +1,5 @@
+run,reported_accuracy,macro_f1,weighted_f1,evaluation_count
+acceleration_baseline,0.9719,0.9384,0.973,17279
+braking_baseline,0.9614,0.86,0.9626,20321
+turning_baseline,0.8446,0.5124,0.8821,40191
+turning_balanced,0.842,0.7244,0.8833,40191
